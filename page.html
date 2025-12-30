@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Old Money Leather — Heritage Bags</title>
+  <meta name="description" content="Old Money Leather crafts heritage-quality leather bags with quiet luxury and timeless style. Explore our portfolio, story, and bespoke services." />
+  <meta name="theme-color" content="#0f0f0e" />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Old Money Leather — Heritage Bags" />
+  <meta property="og:description" content="Quiet luxury, handcrafted leather bags, made to last generations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/og-cover.jpg" />
+  <meta property="og:url" content="https://yourdomain.com" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind via CDN (for quick start). Replace with a compiled build in production. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Inter', 'ui-sans-serif', 'system-ui']
+          },
+          colors: {
+            ink: '#0f0f0e',
+            bone: '#F5F2EA',
+            linen: '#EFE9DC',
+            brass: '#C1A875',
+            olive: '#4A4B3E',
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle fade-in */
+    .fade-in { animation: fade 800ms ease-out forwards; opacity: 0; }
+    @keyframes fade { to { opacity: 1; } }
+    /* Simple marquee for press logos */
+    .marquee { display:flex; overflow:hidden; position:relative; }
+    .marquee-track { display:flex; gap:4rem; animation: scroll 30s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    /* Basic lightbox */
+    dialog::backdrop { background: rgba(0,0,0,.6); }
+  </style>
+</head>
+<body class="bg-bone text-ink antialiased">
+  <!-- Top Banner -->
+  <div class="w-full bg-ink text-bone text-center text-sm py-2">Bespoke orders open for Autumn/Winter. Lead time: 4–6 weeks.</div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-bone/90 backdrop-blur border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="#" class="flex items-center gap-3">
+        <!-- Inline monogram logo (editable) -->
+        <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+          <circle cx="32" cy="32" r="30" stroke="#0f0f0e" stroke-width="2"/>
+          <path d="M20 44V20h6c10 0 18 4 18 12s-8 12-18 12h-6Zm6-6h5c6 0 10-2 10-6s-4-6-10-6h-5v12Z" fill="#0f0f0e"/>
+        </svg>
+        <span class="font-serif text-2xl tracking-[0.04em]">Old Money Leather</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#collections" class="hover:text-olive">Collections</a>
+        <a href="#story" class="hover:text-olive">Our Story</a>
+        <a href="#craft" class="hover:text-olive">Craft</a>
+        <a href="#lookbook" class="hover:text-olive">Lookbook</a>
+        <a href="#contact" class="hover:text-olive">Contact</a>
+      </nav>
+      <button id="mobileBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border"><span class="sr-only">Menu</span>☰</button>
+    </div>
+    <!-- Mobile drawer -->
+    <div id="mobileMenu" class="md:hidden hidden border-t bg-bone">
+      <nav class="px-4 py-4 flex flex-col gap-4 text-base">
+        <a href="#collections" class="hover:text-olive">Collections</a>
+        <a href="#story" class="hover:text-olive">Our Story</a>
+        <a href="#craft" class="hover:text-olive">Craft</a>
+        <a href="#lookbook" class="hover:text-olive">Lookbook</a>
+        <a href="#contact" class="hover:text-olive">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center py-16 lg:py-24">
+      <div class="fade-in">
+        <h1 class="font-serif text-5xl sm:text-6xl leading-tight">Quiet luxury, 
+          <span class="text-olive">handcrafted</span> to last generations.</h1>
+        <p class="mt-6 text-lg text-neutral-700 max-w-xl">Each bag is cut, stitched, and burnished by hand using full‑grain European leather and solid brass hardware. Designed for understated elegance.</p>
+        <div class="mt-8 flex gap-4">
+          <a href="#collections" class="px-5 py-3 rounded-2xl bg-ink text-bone shadow-soft">Explore Collection</a>
+          <a href="#contact" class="px-5 py-3 rounded-2xl border">Bespoke Inquiry</a>
+        </div>
+        <!-- Press strip -->
+        <div class="mt-12">
+          <div class="marquee border-y py-3">
+            <div class="marquee-track">
+              <img src="/assets/press/ft.svg" alt="Financial Times" class="h-8 opacity-60">
+              <img src="/assets/press/mrporter.svg" alt="Mr Porter" class="h-8 opacity-60">
+              <img src="/assets/press/robbreport.svg" alt="Robb Report" class="h-8 opacity-60">
+              <img src="/assets/press/esquire.svg" alt="Esquire" class="h-8 opacity-60">
+              <img src="/assets/press/gq.svg" alt="GQ" class="h-8 opacity-60">
+              <!-- duplicate for seamless loop -->
+              <img src="/assets/press/ft.svg" alt="Financial Times" class="h-8 opacity-60">
+              <img src="/assets/press/mrporter.svg" alt="Mr Porter" class="h-8 opacity-60">
+              <img src="/assets/press/robbreport.svg" alt="Robb Report" class="h-8 opacity-60">
+              <img src="/assets/press/esquire.svg" alt="Esquire" class="h-8 opacity-60">
+              <img src="/assets/press/gq.svg" alt="GQ" class="h-8 opacity-60">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-soft">
+        <img src="/assets/hero.jpg" alt="Handcrafted leather tote on marble" class="absolute inset-0 w-full h-full object-cover"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section id="collections" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="font-serif text-4xl">Signature Collection</h2>
+          <p class="mt-3 text-neutral-600 max-w-2xl">A curated portfolio of our most requested silhouettes. Each piece is made in small batches; custom sizes and leathers available on request.</p>
+        </div>
+        <a href="#contact" class="hidden md:inline-block px-5 py-3 rounded-2xl border">Request Lookbook PDF</a>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Product Card Template -->
+        <article class="group rounded-3xl overflow-hidden border bg-bone/40">
+          <button class="relative block aspect-[4/5] w-full" onclick="openLightbox('/assets/bags/duchess.jpg','Duchess Top‑Handle','A structured top‑handle with subtle gussets and rolled handles.')">
+            <img src="/assets/bags/duchess.jpg" alt="Duchess Top‑Handle bag" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform"/>
+          </button>
+          <div class="p-5">
+            <h3 class="font-serif text-2xl">Duchess Top‑Handle</h3>
+            <p class="text-sm text-neutral-600">Box calf • Brass lock • Hand‑stitched</p>
+            <div class="mt-3 flex items-center justify-between">
+              <span class="font-medium">Starting $1,450</span>
+              <a href="#contact" class="text-sm underline underline-offset-4">Bespoke</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="group rounded-3xl overflow-hidden border bg-bone/40">
+          <button class="relative block aspect-[4/5] w-full" onclick="openLightbox('/assets/bags/cabinet.jpg','Cabinet Weekender','A minimal weekender with lockable zipper and reinforced base.')">
+            <img src="/assets/bags/cabinet.jpg" alt="Cabinet Weekender bag" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform"/>
+          </button>
+          <div class="p-5">
+            <h3 class="font-serif text-2xl">Cabinet Weekender</h3>
+            <p class="text-sm text-neutral-600">Full‑grain hide • Riri zip • Suede lining</p>
+            <div class="mt-3 flex items-center justify-between">
+              <span class="font-medium">Starting $1,980</span>
+              <a href="#contact" class="text-sm underline underline-offset-4">Bespoke</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="group rounded-3xl overflow-hidden border bg-bone/40">
+          <button class="relative block aspect-[4/5] w-full" onclick="openLightbox('/assets/bags/signet.jpg','Signet Crossbody','Our everyday crossbody with signature saddle stitching.')">
+            <img src="/assets/bags/signet.jpg" alt="Signet Crossbody bag" class="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform"/>
+          </button>
+          <div class="p-5">
+            <h3 class="font-serif text-2xl">Signet Crossbody</h3>
+            <p class="text-sm text-neutral-600">Barenia • Edge‑painted • Adjustable strap</p>
+            <div class="mt-3 flex items-center justify-between">
+              <span class="font-medium">Starting $980</span>
+              <a href="#contact" class="text-sm underline underline-offset-4">Bespoke</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Finishes -->
+      <div class="mt-16 rounded-3xl border bg-bone/60 p-8">
+        <h3 class="font-serif text-3xl">Leather & Finishes</h3>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-2xl p-4 bg-white border">
+            <div class="h-24 rounded-xl bg-[url('/assets/swatches/boxcalf.jpg')] bg-cover bg-center"></div>
+            <h4 class="mt-3 font-medium">Box Calf</h4>
+            <p class="text-sm text-neutral-600">Smooth, structured, develops gentle sheen.</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-white border">
+            <div class="h-24 rounded-xl bg-[url('/assets/swatches/barenia.jpg')] bg-cover bg-center"></div>
+            <h4 class="mt-3 font-medium">Barenia</h4>
+            <p class="text-sm text-neutral-600">Supple, ages beautifully with rich patina.</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-white border">
+            <div class="h-24 rounded-xl bg-[url('/assets/swatches/pebble.jpg')] bg-cover bg-center"></div>
+            <h4 class="mt-3 font-medium">Pebble Grain</h4>
+            <p class="text-sm text-neutral-600">Durable everyday texture, hides wear.</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-white border">
+            <div class="h-24 rounded-xl bg-[url('/assets/swatches/suede.jpg')] bg-cover bg-center"></div>
+            <h4 class="mt-3 font-medium">Suede</h4>
+            <p class="text-sm text-neutral-600">Soft touch, luxurious lining option.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="rounded-3xl overflow-hidden shadow-soft order-2 lg:order-1">
+        <img src="/assets/workbench.jpg" alt="Artisan at workbench hand stitching" class="w-full h-full object-cover"/>
+      </div>
+      <div class="order-1 lg:order-2">
+        <h2 class="font-serif text-4xl">A family atelier since 1972</h2>
+        <p class="mt-4 text-neutral-700">Our workshop began as a small bench in a stone‑lined cellar. Today, we still cut by hand, skive with knives, and stitch with linen thread and awls—techniques that predate machines. No logos, no noise—just proportion, leather, and time.</p>
+        <ul class="mt-6 space-y-3 text-neutral-700">
+          <li>• Hand saddle‑stitched seams for strength</li>
+          <li>• Edges burnished with beeswax for longevity</li>
+          <li>• Hardware in solid brass or palladium</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft / Timeline -->
+  <section id="craft" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-4xl">The Craft</h2>
+      <div class="mt-10 grid lg:grid-cols-3 gap-8">
+        <div class="rounded-3xl border p-6 bg-bone/50">
+          <span class="text-sm uppercase tracking-widest text-neutral-500">01</span>
+          <h3 class="mt-2 font-serif text-2xl">Cut & Skive</h3>
+          <p class="mt-2 text-neutral-700">Patterns are hand‑cut, then edges thinned for elegant folds.</p>
+        </div>
+        <div class="rounded-3xl border p-6 bg-bone/50">
+          <span class="text-sm uppercase tracking-widest text-neutral-500">02</span>
+          <h3 class="mt-2 font-serif text-2xl">Stitch</h3>
+          <p class="mt-2 text-neutral-700">Two needles, one thread—saddle stitching outlasts machines.</p>
+        </div>
+        <div class="rounded-3xl border p-6 bg-bone/50">
+          <span class="text-sm uppercase tracking-widest text-neutral-500">03</span>
+          <h3 class="mt-2 font-serif text-2xl">Finish</h3>
+          <p class="mt-2 text-neutral-700">Edges are painted and burnished; hardware is set and tested.</p>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="mt-16 rounded-3xl border p-8 bg-bone/60">
+        <h3 class="font-serif text-3xl">Client Notes</h3>
+        <div class="mt-6 grid md:grid-cols-3 gap-6">
+          <blockquote class="bg-white border rounded-2xl p-6">“The proportions are perfect—quiet, elegant, and purposeful.”<br><span class="text-sm text-neutral-600">— E. Beaumont</span></blockquote>
+          <blockquote class="bg-white border rounded-2xl p-6">“Five years in, the patina is incredible. Worth the wait.”<br><span class="text-sm text-neutral-600">— J. Rahman</span></blockquote>
+          <blockquote class="bg-white border rounded-2xl p-6">“Attention to detail that rivals the grandes maisons.”<br><span class="text-sm text-neutral-600">— N. Tanaka</span></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section id="lookbook" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="font-serif text-4xl">Lookbook</h2>
+          <p class="mt-3 text-neutral-600">From atelier to street—selected images from our archives.</p>
+        </div>
+        <button onclick="openLightbox('/assets/lookbook/01.jpg','Lookbook','')" class="px-5 py-3 rounded-2xl border">Open Lightbox</button>
+      </div>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        <button onclick="openLightbox('/assets/lookbook/01.jpg','Lookbook 1','')" class="aspect-square overflow-hidden rounded-2xl"><img src="/assets/lookbook/01.jpg" alt="Lookbook 1" class="w-full h-full object-cover"/></button>
+        <button onclick="openLightbox('/assets/lookbook/02.jpg','Lookbook 2','')" class="aspect-square overflow-hidden rounded-2xl"><img src="/assets/lookbook/02.jpg" alt="Lookbook 2" class="w-full h-full object-cover"/></button>
+        <button onclick="openLightbox('/assets/lookbook/03.jpg','Lookbook 3','')" class="aspect-square overflow-hidden rounded-2xl"><img src="/assets/lookbook/03.jpg" alt="Lookbook 3" class="w-full h-full object-cover"/></button>
+        <button onclick="openLightbox('/assets/lookbook/04.jpg','Lookbook 4','')" class="aspect-square overflow-hidden rounded-2xl"><img src="/assets/lookbook/04.jpg" alt="Lookbook 4" class="w-full h-full object-cover"/></button>
+        <button onclick="openLightbox('/assets/lookbook/05.jpg','Lookbook 5','')" class="aspect-square overflow-hidden rounded-2xl"><img src="/assets/lookbook/05.jpg" alt="Lookbook 5" class="w-full h-full object-cover"/></button>
+        <button onclick="openLightbox('/assets/lookbook/06.jpg','Lookbook 6','')" class="aspect-square overflow-hidden rounded-2xl"><img src="/assets/lookbook/06.jpg" alt="Lookbook 6" class="w-full h-full object-cover"/></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12">
+      <div>
+        <h2 class="font-serif text-4xl">Bespoke & Orders</h2>
+        <p class="mt-3 text-neutral-700">For commissions, fittings, or wholesale inquiries, leave a note below. We respond within two business days.</p>
+        <form class="mt-8 grid grid-cols-1 gap-4" onsubmit="handleSubmit(event)">
+          <label class="block">
+            <span class="text-sm">Full Name</span>
+            <input required type="text" name="name" class="mt-1 w-full rounded-xl border p-3 bg-bone/40" placeholder="Jane Doe" />
+          </label>
+          <label class="block">
+            <span class="text-sm">Email</span>
+            <input required type="email" name="email" class="mt-1 w-full rounded-xl border p-3 bg-bone/40" placeholder="jane@example.com" />
+          </label>
+          <label class="block">
+            <span class="text-sm">Message</span>
+            <textarea required name="message" rows="4" class="mt-1 w-full rounded-xl border p-3 bg-bone/40" placeholder="Tell us about your ideal bag…"></textarea>
+          </label>
+          <div class="flex items-center justify-between">
+            <label class="inline-flex items-center gap-2 text-sm"><input type="checkbox" class="rounded"/> Subscribe to journal</label>
+            <button type="submit" class="px-5 py-3 rounded-2xl bg-ink text-bone">Send Inquiry</button>
+          </div>
+          <p id="formNote" class="text-sm text-olive hidden">Thank you—your note has been received.</p>
+        </form>
+      </div>
+      <div class="rounded-3xl border p-8 bg-bone/60">
+        <h3 class="font-serif text-2xl">Atelier</h3>
+        <p class="mt-2">By appointment only</p>
+        <p class="mt-2 text-neutral-700">12 Savile Row, Mayfair<br>London W1</p>
+        <p class="mt-6 text-sm text-neutral-600">Mon–Fri 10:00–18:00 • Sat 11:00–16:00</p>
+        <div class="mt-6 aspect-[16/10] rounded-2xl overflow-hidden">
+          <iframe title="Map" class="w-full h-full" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9926.045!2d-0.146!3d51.511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTHCsDMwJzQwLjAiTiAwwrAwOCc0NS4yIlc!5e0!3m2!1sen!2suk!4v1686161616161"></iframe>
+        </div>
+        <div class="mt-6">
+          <h4 class="font-medium">Stockists</h4>
+          <ul class="mt-2 text-neutral-700 space-y-1">
+            <li>Barrow & Pike — London</li>
+            <li>Maison de L'Atelier — Paris</li>
+            <li>Haruya — Tokyo</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid md:grid-cols-4 gap-8 text-sm">
+      <div>
+        <div class="flex items-center gap-3">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+            <circle cx="32" cy="32" r="30" stroke="#0f0f0e" stroke-width="2"/>
+            <path d="M20 44V20h6c10 0 18 4 18 12s-8 12-18 12h-6Zm6-6h5c6 0 10-2 10-6s-4-6-10-6h-5v12Z" fill="#0f0f0e"/>
+          </svg>
+          <span class="font-serif text-lg">Old Money Leather</span>
+        </div>
+        <p class="mt-3 text-neutral-600">Quiet luxury since 1972.</p>
+      </div>
+      <div>
+        <h5 class="font-medium">Shop</h5>
+        <ul class="mt-2 space-y-1">
+          <li><a href="#collections" class="hover:underline">Signature</a></li>
+          <li><a href="#lookbook" class="hover:underline">Lookbook</a></li>
+          <li><a href="#contact" class="hover:underline">Bespoke</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-medium">Company</h5>
+        <ul class="mt-2 space-y-1">
+          <li><a href="#story" class="hover:underline">Story</a></li>
+          <li><a href="#craft" class="hover:underline">Craft</a></li>
+          <li><a href="#contact" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-medium">Newsletter</h5>
+        <form class="mt-2 flex gap-2" onsubmit="event.preventDefault(); alert('Subscribed!')">
+          <input type="email" placeholder="Email address" class="flex-1 rounded-xl border p-3 bg-bone/40" required>
+          <button class="px-4 rounded-xl border">Sign up</button>
+        </form>
+      </div>
+    </div>
+    <div class="text-center text-xs text-neutral-500 py-6">© <span id="year"></span> Old Money Leather. All rights reserved.</div>
+  </footer>
+
+  <!-- Lightbox Dialog -->
+  <dialog id="lightbox" class="rounded-2xl p-0 w-[min(92vw,980px)]">
+    <div class="relative bg-black">
+      <button onclick="closeLightbox()" class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-white/90">✕</button>
+      <img id="lightboxImg" src="" alt="" class="w-full h-auto object-contain"/>
+    </div>
+    <div class="p-4 bg-white">
+      <h3 id="lightboxTitle" class="font-serif text-2xl"></h3>
+      <p id="lightboxDesc" class="text-neutral-700"></p>
+    </div>
+  </dialog>
+
+  <!-- Structured Data (JSON‑LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Old Money Leather",
+    "url": "https://yourdomain.com",
+    "logo": "https://yourdomain.com/assets/logo.png",
+    "sameAs": [
+      "https://www.instagram.com/yourbrand",
+      "https://www.pinterest.com/yourbrand"
+    ]
+  }
+  </script>
+
+  <!-- Minimal JS -->
+  <script>
+    const mobileBtn = document.getElementById('mobileBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openLightbox(src, title, desc) {
+      const lb = document.getElementById('lightbox');
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxTitle').textContent = title || '';
+      document.getElementById('lightboxDesc').textContent = desc || '';
+      lb.showModal();
+    }
+    function closeLightbox(){ document.getElementById('lightbox').close(); }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(e.target).entries());
+      console.log('Form submission', data);
+      document.getElementById('formNote').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
